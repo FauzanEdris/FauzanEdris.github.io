@@ -2,7 +2,7 @@
 
 ## Purpose
 
-A professional portfolio for Fauzan Edris, a software developer based in Bali, Indonesia. It should help recruiters understand his work, contributions and technical skills. English is the initial content language. LinkedIn and GitHub are the preferred contact links. The WordPress.org work account is a historical reference within the Jeg Kit project, not a contact method.
+A professional portfolio for Fauzan Edris, a software developer based in Bali, Indonesia. It should help recruiters understand his work, contributions and technical skills. English is the initial content language. LinkedIn, GitHub, and WordPress.org (`fauzanjegstudio`, recognized with Plugin Developer and Support Contributor '26 badges) are the public profile/contact links.
 
 ## Goals and constraints
 
@@ -16,7 +16,7 @@ A professional portfolio for Fauzan Edris, a software developer based in Bali, I
 
 Fauzan has developed and maintained team products at Jegstudio. He had primary responsibility for Jeg Kit and led development and maintenance of Profecient and Magnitude. He contributed to JNews and Gutenverse. Avoid implying he created these team products alone, inventing statistics or claiming unreleased work was released. His thesis was a teaching assistant information system built using Nuxt.js, Node.js, Express.js and MongoDB, where candidates register and select course schedules. He studied Computer Systems with a Networking specialization at ITB STIKOM Bali.
 
-Experience includes PHP, JavaScript, React, jQuery, WordPress, Elementor and Gutenberg; Nuxt.js, Node.js, Express.js and MongoDB were used in the thesis project. Do not invent skills or claims. Confirm unclear details with Fauzan.
+Experience includes PHP, JavaScript, SQL, HTML5, CSS3, React.js, jQuery, Umbrella JS, Vue.js, Nuxt.js, Node.js, Express.js, CodeIgniter 3, Socket.IO, Bootstrap, MySQL, MongoDB, REST APIs, AJAX/JSON, WordPress, Elementor, Gutenberg, WooCommerce, WPML, Git, SVN, and AI coding tools. Independent and academic projects include SIAS (Teaching Assistant Information System with public Frontend and Backend repositories), SAB (Sistem Antrian Bireuen), and TAKBIR (Tanya Kantah Bireuen). Do not invent skills or claims. Confirm unclear details with Fauzan.
 
 ## Deployment
 

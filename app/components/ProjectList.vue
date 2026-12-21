@@ -1,11 +1,23 @@
 <script setup>
+import { computed } from 'vue'
 import { projects } from '~/data/projects'
+
+const props = defineProps({
+  group: {
+    type: String,
+    default: '',
+  },
+})
+
+const filteredProjects = computed(() => (
+  props.group ? projects.filter(project => project.group === props.group) : projects
+))
 </script>
 
 <template>
-  <article v-for="(project, index) in projects" :key="project.title" class="project">
+  <article v-for="project in filteredProjects" :key="project.title" class="project">
     <div class="project-meta">
-      <span class="project-number">{{ String(index + 1).padStart(2, '0') }} / {{ project.category }}</span>
+      <span class="project-category">{{ project.category }}</span>
       {{ project.role }}
     </div>
     <div>

@@ -1,6 +1,9 @@
 # Work status
 
-Updated: 2026-11-11
+Updated: 2026-12-21
+
+- Portfolio sync with `resume-en.md`: removed sequential `01–06` card numbering in `ProjectList.vue` to avoid duplicating section numbers; separated `01 / Selected work` into **Jegstudio Products** (`Jeg Kit for Elementor`, `Profecient`, `Magnitude`, `JNews`, `Gutenverse`) and **Independent & Academic Projects** (`SIAS` with Frontend/Backend GitHub links, `SAB`, and `TAKBIR`); synced `Tools & technologies` with `resume-en.md`; updated product descriptions (including vanilla JS/jQuery "Wow Effect" animations, AJAX revision handling, WPML compatibility, WordPress.org SVN releases, WooCommerce, and Umbrella JS); and added the WordPress.org profile link (`Plugin Developer` & `Support Contributor '26` badges) to the contact section and JSON-LD `sameAs`.
+- Verification: `node --test tests/*.test.mjs` passed (2/2), `node scripts/generate-sitemap.mjs` generated 6 URLs in `public/sitemap.xml`, and `NUXT_TELEMETRY_DISABLED=1 ./node_modules/.bin/nuxt generate` succeeded (14 prerendered routes, `.output/public` generated). Not yet deployed or pushed.
 
 - Local improvement: the sitemap generator and Nuxt prerendering share one project-route list; invalid or duplicate slugs fail validation, and prerender errors fail the build. `pnpm test` passed (2 tests), and a Cloudflare static-preset build generated the six sitemap URLs and matching HTML files. This is not yet published and does not establish why Google previously reported a sitemap fetch failure.
 
