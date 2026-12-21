@@ -6,7 +6,7 @@ export const projects = [
     role: 'Primary Responsibility · Development · Maintenance · Support',
     title: 'Jeg Kit for Elementor',
     slug: 'jeg-kit',
-    description: 'Held primary responsibility for development, maintenance, compatibility, security fixes, and WordPress.org SVN releases. Built Elementor & WooCommerce widgets, React.js dashboard interfaces, and "Wow Effect" animations (vanilla JS & jQuery).',
+    description: 'Lead developer & maintainer of Jeg Kit for Elementor at Jegstudio—handling Elementor & WooCommerce widgets, React.js dashboards, security fixes, and WordPress.org SVN releases.',
     technologies: ['WordPress', 'PHP', 'React.js', 'JavaScript', 'jQuery', 'Elementor', 'WooCommerce', 'WPML'],
     overview: 'Jeg Kit extends Elementor with widgets, templates, and theme-building tools. At Jegstudio, I held primary responsibility for its ongoing development, maintenance, WordPress.org Plugins SVN releases, and user support.',
     contributions: [

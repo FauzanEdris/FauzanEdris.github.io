@@ -29,11 +29,27 @@ useHead({
     type: 'application/ld+json',
     innerHTML: JSON.stringify({
       '@context': 'https://schema.org',
-      '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://fauzanedris.my.id/' },
-        { '@type': 'ListItem', position: 2, name: 'Selected work', item: 'https://fauzanedris.my.id/#work' },
-        { '@type': 'ListItem', position: 3, name: project.title, item: canonical },
+      '@graph': [
+        {
+          '@type': 'WebPage',
+          url: canonical,
+          name: `${project.title} — Fauzan Edris`,
+          description: project.description,
+          author: {
+            '@type': 'Person',
+            name: 'Fauzan Edris',
+            alternateName: ['Fauzan Jeg', 'Fauzan Jegstudio', 'fauzanjegstudio'],
+            url: 'https://fauzanedris.my.id/',
+          },
+        },
+        {
+          '@type': 'BreadcrumbList',
+          itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://fauzanedris.my.id/' },
+            { '@type': 'ListItem', position: 2, name: 'Selected work', item: 'https://fauzanedris.my.id/#work' },
+            { '@type': 'ListItem', position: 3, name: project.title, item: canonical },
+          ],
+        },
       ],
     }),
   }],

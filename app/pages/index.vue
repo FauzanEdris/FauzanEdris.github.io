@@ -2,7 +2,7 @@
 const siteUrl = "https://fauzanedris.my.id/"
 useSeoMeta({
   title: "Fauzan Edris — Software & WordPress Developer",
-  description: "Fauzan Edris is a software developer based in Bali, Indonesia, with 6 years of experience in PHP, JavaScript, React.js, MySQL, REST APIs, and WordPress.",
+  description: "Fauzan Edris is a software and WordPress developer based in Bali, Indonesia, with 6 years at Jegstudio leading Jeg Kit for Elementor, Profecient, and Magnitude.",
   ogTitle: "Fauzan Edris — Software & WordPress Developer",
   ogDescription: "Explore Fauzan Edris’s software and WordPress development work.",
   ogType: "website",
@@ -25,8 +25,23 @@ useHead({
       "@context": "https://schema.org",
       "@type": "Person",
       name: "Fauzan Edris",
+      alternateName: ["Fauzan Jeg", "Fauzan Jegstudio", "fauzanjegstudio"],
       url: siteUrl,
-      jobTitle: "Software Developer",
+      jobTitle: "Software & WordPress Developer",
+      worksFor: {
+        "@type": "Organization",
+        name: "Jegstudio",
+      },
+      knowsAbout: [
+        "WordPress",
+        "Jeg Kit for Elementor",
+        "Elementor",
+        "WooCommerce",
+        "PHP",
+        "JavaScript",
+        "React.js",
+        "REST APIs",
+      ],
       sameAs: [
         "https://www.linkedin.com/in/fauzanedris/",
         "https://github.com/FauzanEdris",
@@ -146,7 +161,7 @@ const skills = [
         <a href="https://github.com/FauzanEdris">GitHub ↗</a>
         <a href="https://profiles.wordpress.org/fauzanjegstudio/">WordPress.org ↗</a>
       </div>
-      <p class="contact-note">WordPress.org profile recognized with <strong>Plugin Developer</strong> and <strong>Support Contributor ’26</strong> badges.</p>
+      <p class="contact-note">WordPress.org profile (<strong>fauzanjegstudio</strong>) recognized with <strong>Plugin Developer</strong> and <strong>Support Contributor ’26</strong> badges.</p>
     </div>
   </section>
 </main>
