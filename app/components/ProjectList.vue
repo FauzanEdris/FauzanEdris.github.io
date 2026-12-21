@@ -21,7 +21,7 @@ const filteredProjects = computed(() => (
       {{ project.role }}
     </div>
     <div>
-      <h3>{{ project.title }}</h3>
+      <h4>{{ project.title }}</h4>
       <p>{{ project.description }}</p>
       <div class="tags">{{ project.technologies.join(' / ') }}</div>
       <p v-if="project.slug"><NuxtLink class="text-link" :to="`/projects/${project.slug}/`">Explore {{ project.title }} ↗</NuxtLink></p>

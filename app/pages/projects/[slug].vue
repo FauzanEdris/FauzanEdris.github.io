@@ -23,7 +23,21 @@ useSeoMeta({
   twitterImage: 'https://fauzanedris.my.id/images/social-preview.png',
   twitterImageAlt: 'Fauzan Edris — software and WordPress developer based in Bali',
 })
-useHead({ link: [{ rel: 'canonical', href: canonical }] })
+useHead({
+  link: [{ rel: 'canonical', href: canonical }],
+  script: [{
+    type: 'application/ld+json',
+    innerHTML: JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: 'https://fauzanedris.my.id/' },
+        { '@type': 'ListItem', position: 2, name: 'Selected work', item: 'https://fauzanedris.my.id/#work' },
+        { '@type': 'ListItem', position: 3, name: project.title, item: canonical },
+      ],
+    }),
+  }],
+})
 </script>
 
 <template>
@@ -40,7 +54,7 @@ useHead({ link: [{ rel: 'canonical', href: canonical }] })
       <h1>{{ project.title }}</h1>
       <p class="detail-lead">{{ project.overview }}</p>
       <figure class="project-screenshot">
-        <img :src="`/images/projects/${project.slug}.webp`" :alt="`Screenshot of the ${project.title} website landing page`" width="1440" height="900" loading="lazy" decoding="async">
+        <img :src="`/images/projects/${project.slug}.webp`" :alt="`Screenshot of the ${project.title} website landing page`" width="1440" height="900" fetchpriority="high" decoding="async">
         <figcaption>Product website landing page, captured November 2026.</figcaption>
       </figure>
       <div class="detail-grid">
