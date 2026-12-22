@@ -1,5 +1,32 @@
 <script setup>
 const siteUrl = "https://fauzanedris.my.id/"
+const skills = [
+  "PHP",
+  "JavaScript",
+  "SQL",
+  "HTML5 & CSS3",
+  "React.js",
+  "jQuery",
+  "Umbrella JS",
+  "Vue.js",
+  "Nuxt.js",
+  "Node.js",
+  "Express.js",
+  "CodeIgniter 3",
+  "Socket.IO",
+  "Bootstrap",
+  "MySQL",
+  "MongoDB",
+  "REST APIs",
+  "AJAX & JSON",
+  "WordPress",
+  "Elementor",
+  "Gutenberg",
+  "WooCommerce",
+  "WPML",
+  "Git & SVN",
+  "AI Coding Tools",
+]
 useSeoMeta({
   title: "Fauzan Edris — Software & WordPress Developer",
   description: "Fauzan Edris is a software and WordPress developer based in Bali, Indonesia, with 6 years at Jegstudio leading Jeg Kit for Elementor, Profecient, and Magnitude.",
@@ -32,16 +59,7 @@ useHead({
         "@type": "Organization",
         name: "Jegstudio",
       },
-      knowsAbout: [
-        "WordPress",
-        "Jeg Kit for Elementor",
-        "Elementor",
-        "WooCommerce",
-        "PHP",
-        "JavaScript",
-        "React.js",
-        "REST APIs",
-      ],
+      knowsAbout: ["Jeg Kit for Elementor", ...skills],
       sameAs: [
         "https://www.linkedin.com/in/fauzanedris/",
         "https://github.com/FauzanEdris",
@@ -50,34 +68,6 @@ useHead({
     }),
   }],
 })
-
-const skills = [
-  "PHP",
-  "JavaScript",
-  "SQL",
-  "HTML5 & CSS3",
-  "React.js",
-  "jQuery",
-  "Umbrella JS",
-  "Vue.js",
-  "Nuxt.js",
-  "Node.js",
-  "Express.js",
-  "CodeIgniter 3",
-  "Socket.IO",
-  "Bootstrap",
-  "MySQL",
-  "MongoDB",
-  "REST APIs",
-  "AJAX & JSON",
-  "WordPress",
-  "Elementor",
-  "Gutenberg",
-  "WooCommerce",
-  "WPML",
-  "Git & SVN",
-  "AI Coding Tools",
-]
 </script>
 
 <template>
